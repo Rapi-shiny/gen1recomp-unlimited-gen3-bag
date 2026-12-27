@@ -1,7 +1,7 @@
 {
   "id": "unlimited_hoenn_bag",
-  "name": "Unlimited Hoenn Bag",
-  "version": "0.1.1",
+  "name": "Unlimited Gen3 Bag",
+  "version": "0.1.2",
   "api": 2,
   "entry": "main.lua",
   "profile": "content",
@@ -17,6 +17,6 @@
   "permissions": [
     "engine_internals"
   ],
-  "github": "Rapi-shiny/gen1recomp-unlimited-hoenn-bag",
+  "github": "Rapi-shiny/gen1recomp-unlimited-gen3-bag",
   "description": "Removes the bag pocket slot limits in Pokémon Ruby, Sapphire, Emerald, FireRed and LeafGreen."
 }
