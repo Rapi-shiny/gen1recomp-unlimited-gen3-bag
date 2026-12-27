@@ -1,10 +1,10 @@
 return function(mod)
   local Profile = require("src.core.game3.profile")
 
-  -- Change only the Hoenn profiles before a save can be loaded or migrated.
+  -- Change only the supported Gen III profiles before saves are loaded.
   -- Profiles are cached by the engine and reapplied when the game changes.
   local profiles = {}
-  for _, version in ipairs({ "ruby", "sapphire", "emerald" }) do
+  for _, version in ipairs({ "ruby", "sapphire", "emerald", "firered", "leafgreen" }) do
     local row = Profile.of(version)
     if row and row.id == version and row.bag and row.bag.capacity then
       profiles[row.bag] = true

@@ -1,6 +1,6 @@
 # Unlimited Hoenn Bag
 
-Removes the bag pocket slot limits in Pokémon Ruby, Sapphire and Emerald in Gen1Recomp Deluxe.
+Removes the bag pocket slot limits in Pokémon Ruby, Sapphire, Emerald, FireRed and LeafGreen in Gen1Recomp Deluxe.
 
 ## Installation
 
@@ -21,3 +21,5 @@ The mod uses the engine's internal game profiles and requires the `engine_intern
 ## Compatibility
 
 Developed against Gen1Recomp v0.4.20. Restart Gen1Recomp after enabling or disabling the mod so the original profile settings are reloaded.
+
+FireRed and LeafGreen use their own bag profiles, including the TM Case and Berry Pouch. Their normal item stack sizes remain unchanged.
